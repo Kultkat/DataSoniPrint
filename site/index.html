@@ -95,6 +95,11 @@
     .card p { margin: 0; color: var(--muted); font-size: 1rem; }
     .card .icon { font-size: 1.8rem; } /* decorative */
 
+    /* Embedded Google Slides deck — responsive 16:9 frame, opens on slide 1. */
+    .slides-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; background: var(--panel);
+      border: 1px solid var(--border); border-radius: 4px; overflow: hidden; }
+    .slides-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
     /* Examples carousel — shows 3 at a time (2 on tablet, 1 on phone),
        arrows page through the rest. Drop image files in the same folder. */
     .carousel { position: relative; }
@@ -302,6 +307,19 @@
           </div>
           <button class="carousel-btn next" id="exNext" type="button" aria-label="Show next examples" aria-controls="exGallery">›</button>
         </div>
+      </section>
+
+      <!-- 🎞️ PRESENTATION — Google Slides embed (deck must stay shared "anyone with the link").
+           Starts on slide 1; viewers page through with the arrows in the frame. -->
+      <section aria-labelledby="slides">
+        <h2 id="slides">Presentation</h2>
+        <div class="slides-frame">
+          <iframe
+            src="https://docs.google.com/presentation/d/1G8EEhpoo7abpxkEaNwns_oSGev5KaUjYR8LGzng-O8U/embed?start=false&amp;loop=false&amp;delayms=5000&amp;slide=1"
+            title="Tactile Data project presentation (Google Slides)"
+            loading="lazy" allowfullscreen></iframe>
+        </div>
+        <p style="margin-top:.6rem;"><a href="https://docs.google.com/presentation/d/1G8EEhpoo7abpxkEaNwns_oSGev5KaUjYR8LGzng-O8U/edit?usp=sharing">Open the slides in Google Slides</a> (new view, full screen).</p>
       </section>
 
       <section aria-labelledby="about">
